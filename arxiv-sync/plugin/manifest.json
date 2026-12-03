@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "arXiv Sync",
+  "version": "0.1.0",
+  "description": "Add missing arXiv papers from a BibTeX file to a collection, and fill empty abstracts and missing PDFs on papers already in the library.",
+  "homepage_url": "https://github.com/KKrampis/zotero-scripts/tree/main/arxiv-sync",
+  "applications": {
+    "zotero": {
+      "id": "arxiv-sync@zotero-scripts",
+      "strict_min_version": "7.0",
+      "strict_max_version": "99.*"
+    }
+  }
+}
