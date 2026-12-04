@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "arxiv-sync@zotero-scripts": {
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://raw.githubusercontent.com/KKrampis/zotero-scripts/main/arxiv-sync/dist/arxiv-sync.xpi",
+          "update_hash": "sha256:5a84e08f023d7988dc7d9e6ab3d5d31e425e16b9d3b00fe1266bfef790c9d034",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "7.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

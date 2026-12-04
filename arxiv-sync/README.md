@@ -26,7 +26,7 @@ handled. Running it twice is safe: the second run finds everything complete.
 3. Select a collection in the left pane, then **Tools → arXiv Sync from BibTeX…**.
 4. Choose **Dry run** first, pick your `.bib` file, read the report (shown in a dialog and copied to the clipboard), then run it for real.
 
-The plugin is not signed or listed in a plugin directory and does not update itself: install a new `.xpi` over the old one.
+The plugin is not signed or listed in a plugin directory. Zotero requires a manifest `update_url`, so it points to [`update.json`](update.json) in this repository; Zotero can then update the plugin from here. `build.sh` regenerates `update.json` (with the `.xpi`'s SHA-256) and refuses to build a manifest that lacks the fields Zotero requires, so commit `dist/arxiv-sync.xpi` and `update.json` together.
 
 ## Use it as a paste-in script
 
@@ -41,7 +41,7 @@ Report lines: `WOULD ADD` / `ADDED`, `WOULD FILL` / `FILLED`, `SKIP … complete
 ## Development
 
 The logic is in [`src/core.js`](src/core.js), shared by both forms. `build.sh` generates
-`arxiv-sync.js` and `dist/arxiv-sync.xpi` from `src/` and `plugin/`; do not edit the generated files.
+`arxiv-sync.js`, `dist/arxiv-sync.xpi` and `update.json` from `src/` and `plugin/`; do not edit the generated files.
 
 ```
 ./build.sh                 # rebuild arxiv-sync.js and dist/arxiv-sync.xpi
